@@ -1,1 +1,0 @@
-Rabin Karp utiliza funciones hash para acelerar el proceso de comparación. El algoritmo Winnowing permite generar huellas digitales de documentos mediante ventanas deslizantes.
