@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mrv43xin-s4dlec",
+    "nombre": "UNIVERSIDAD_NACIONAL_AGRARIA_DE_LA_SELVA.pdf",
+    "tipo": "PDF",
+    "fecha": "2026-07-21T20:34:46.540Z",
+    "processedName": "mrv43xin-s4dlec-UNIVERSIDAD_NACIONAL_AGRARIA_DE_LA_SELVA.txt",
+    "originalName": "mrv43xin-s4dlec-UNIVERSIDAD_NACIONAL_AGRARIA_DE_LA_SELVA.pdf",
+    "palabras": 822,
+    "visual": {
+      "tipo_documento": "PDF",
+      "paginas": 2,
+      "imagenes_detectadas": 3,
+      "tablas_detectadas": 0,
+      "ocr_aplicado": true,
+      "paginas_con_ocr": 1,
+      "palabras_extraidas": 822,
+      "caracteres_extraidos": 3503,
+      "resumen_visual": "PDF procesado: 2 página(s), 0 tabla(s), 3 imagen(es)."
+    },
+    "deleted": false
+  }
+]

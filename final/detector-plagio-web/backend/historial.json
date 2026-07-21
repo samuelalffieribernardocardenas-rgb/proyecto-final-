@@ -1,0 +1,182 @@
+[
+  {
+    "id": "mrv2kr5l-n2jzcv",
+    "fecha": "2026-07-21T19:51:52.185Z",
+    "documento": "Informe_Final_PlagioScan_AI_Completo.pdf",
+    "tipoDocumento": "PDF",
+    "resultadoGeneral": 10.34,
+    "nivelRiesgo": "Bajo",
+    "motor": "C++ Rabin-Karp + Winnowing",
+    "visual": {
+      "tipo_documento": "PDF",
+      "paginas": 40,
+      "imagenes_detectadas": 520,
+      "tablas_detectadas": 29,
+      "ocr_aplicado": true,
+      "paginas_con_ocr": 40,
+      "palabras_extraidas": 17128,
+      "caracteres_extraidos": 121822,
+      "resumen_visual": "PDF procesado: 40 página(s), 29 tabla(s), 520 imagen(es)."
+    },
+    "comparaciones": [
+      {
+        "documento": "mrpay7o4-8kxj9j-Informe_Final_Programacion_I_Referencias_APA7.txt",
+        "similitud": 10.34,
+        "riesgo": "Bajo",
+        "coincidencias": 3001
+      },
+      {
+        "documento": "mrpayds4-bmva8u-Informe_Final_Programacion_I_Referencias_APA7.txt",
+        "similitud": 10.34,
+        "riesgo": "Bajo",
+        "coincidencias": 3001
+      },
+      {
+        "documento": "mrv2jlma-ovp539-Informe_PROGRAMACION_I.txt",
+        "similitud": 7.99,
+        "riesgo": "Bajo",
+        "coincidencias": 1572
+      }
+    ],
+    "deleted": true,
+    "deletedAt": "2026-07-21T19:52:39.888Z"
+  },
+  {
+    "id": "mrv2k9yi-lvsz12",
+    "fecha": "2026-07-21T19:51:29.898Z",
+    "documento": "Informe_Final_Programacion_I_Referencias_APA7__4_.docx",
+    "tipoDocumento": "DOCX",
+    "resultadoGeneral": 84.53,
+    "nivelRiesgo": "Crítico",
+    "motor": "C++ Rabin-Karp + Winnowing",
+    "visual": {
+      "tipo_documento": "DOCX",
+      "paginas": null,
+      "imagenes_detectadas": 2,
+      "tablas_detectadas": 74,
+      "ocr_aplicado": false,
+      "paginas_con_ocr": 0,
+      "palabras_extraidas": 28810,
+      "caracteres_extraidos": 201001,
+      "resumen_visual": "Word procesado: 74 tabla(s), 2 imagen(es)."
+    },
+    "comparaciones": [
+      {
+        "documento": "mrpay7o4-8kxj9j-Informe_Final_Programacion_I_Referencias_APA7.txt",
+        "similitud": 84.53,
+        "riesgo": "Crítico",
+        "coincidencias": 18246
+      },
+      {
+        "documento": "mrpayds4-bmva8u-Informe_Final_Programacion_I_Referencias_APA7.txt",
+        "similitud": 84.53,
+        "riesgo": "Crítico",
+        "coincidencias": 18246
+      },
+      {
+        "documento": "mrv2jlma-ovp539-Informe_PROGRAMACION_I.txt",
+        "similitud": 19.08,
+        "riesgo": "Bajo",
+        "coincidencias": 4657
+      }
+    ],
+    "deleted": true,
+    "deletedAt": "2026-07-21T19:52:41.363Z"
+  },
+  {
+    "id": "mrpayj0v-tyeyhv",
+    "fecha": "2026-07-17T18:59:54.703Z",
+    "documento": "Informe_Final_Programacion_I_Samuel_Bernardo_Cardenas.docx",
+    "tipoDocumento": "DOCX",
+    "resultadoGeneral": 36.81,
+    "nivelRiesgo": "Moderado",
+    "motor": "C++ Rabin-Karp + Winnowing",
+    "visual": {
+      "tipo_documento": "DOCX",
+      "paginas": null,
+      "imagenes_detectadas": 2,
+      "tablas_detectadas": 11,
+      "ocr_aplicado": false,
+      "paginas_con_ocr": 0,
+      "palabras_extraidas": 48879,
+      "caracteres_extraidos": 348674,
+      "resumen_visual": "Word procesado: 11 tabla(s), 2 imagen(es)."
+    },
+    "comparaciones": [
+      {
+        "documento": "mrpay7o4-8kxj9j-Informe_Final_Programacion_I_Referencias_APA7.txt",
+        "similitud": 36.81,
+        "riesgo": "Moderado",
+        "coincidencias": 10824
+      },
+      {
+        "documento": "mrpayds4-bmva8u-Informe_Final_Programacion_I_Referencias_APA7.txt",
+        "similitud": 36.81,
+        "riesgo": "Moderado",
+        "coincidencias": 10824
+      }
+    ],
+    "deleted": true,
+    "deletedAt": "2026-07-21T19:52:42.865Z"
+  },
+  {
+    "id": "mr9g9osf-xr0i2z",
+    "fecha": "2026-07-06T16:44:14.655Z",
+    "documento": "Resumen_Tecnico_Windows_Examen_2hojas_CON_COMANDOS.pdf",
+    "tipoDocumento": "PDF",
+    "resultadoGeneral": 3.27,
+    "nivelRiesgo": "Bajo",
+    "motor": "C++ Rabin-Karp + Winnowing",
+    "visual": {
+      "tipo_documento": "PDF",
+      "paginas": 2,
+      "imagenes_detectadas": 0,
+      "tablas_detectadas": 10,
+      "ocr_aplicado": false,
+      "paginas_con_ocr": 0,
+      "palabras_extraidas": 3655,
+      "caracteres_extraidos": 25944,
+      "resumen_visual": "PDF procesado: 2 página(s), 10 tabla(s), 0 imagen(es)."
+    },
+    "comparaciones": [
+      {
+        "documento": "mr9g6m8i-rf1n20-samue_bernardo.txt",
+        "similitud": 3.27,
+        "riesgo": "Bajo",
+        "coincidencias": 149
+      }
+    ],
+    "deleted": true,
+    "deletedAt": "2026-07-21T19:52:44.610Z"
+  },
+  {
+    "id": "mr9g6vyd-hl3iz2",
+    "fecha": "2026-07-06T16:42:03.973Z",
+    "documento": "samuel_bernardo_c.pdf",
+    "tipoDocumento": "PDF",
+    "resultadoGeneral": 99.59,
+    "nivelRiesgo": "Crítico",
+    "motor": "C++ Rabin-Karp + Winnowing",
+    "visual": {
+      "tipo_documento": "PDF",
+      "paginas": 4,
+      "imagenes_detectadas": 1,
+      "tablas_detectadas": 0,
+      "ocr_aplicado": true,
+      "paginas_con_ocr": 1,
+      "palabras_extraidas": 1530,
+      "caracteres_extraidos": 9963,
+      "resumen_visual": "PDF procesado: 4 página(s), 0 tabla(s), 1 imagen(es)."
+    },
+    "comparaciones": [
+      {
+        "documento": "mr9g6m8i-rf1n20-samue_bernardo.txt",
+        "similitud": 99.59,
+        "riesgo": "Crítico",
+        "coincidencias": 1712
+      }
+    ],
+    "deleted": true,
+    "deletedAt": "2026-07-21T19:52:47.051Z"
+  }
+]

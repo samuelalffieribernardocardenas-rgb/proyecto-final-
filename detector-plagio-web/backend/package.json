@@ -1,0 +1,1 @@
+{"name":"plagioscan-backend","version":"2.0.0","description":"Backend PlagioScan AI sin dependencias Node externas","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{}}

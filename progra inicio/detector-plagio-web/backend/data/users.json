@@ -1,0 +1,28 @@
+[
+  {
+    "id": "mrv3y8xt-4p7ksj",
+    "username": "samuelito_bc",
+    "googleEmail": "samuel@gmail.com",
+    "role": "admin",
+    "passwordSalt": "6095329b0bb5fd733b626ca5ce48a9c5",
+    "passwordHash": "b47b29f32b940d7256c16120b1f91da2e9874a5fbb7cf844ba44ee4039307931863bf4d22ee8bbb390577d0c28e61b3d0595faea539c9e510b4214b918c2e2e4",
+    "failedAttempts": 0,
+    "lockUntil": 0,
+    "createdAt": "2026-07-21T20:30:21.422Z",
+    "lastLoginAt": "2026-07-21T22:07:31.896Z",
+    "active": true
+  },
+  {
+    "id": "mrv41684-0l9ty9",
+    "username": "yago_andy",
+    "googleEmail": "yago@gmail.com",
+    "role": "user",
+    "passwordSalt": "1913f7d26708198bfe3b9f39d9b3761d",
+    "passwordHash": "3cd9c6813d30bc38d25e32bdb2849a15d4230ecee6067363f0986129f31b7307d202f22785e4c9338dbb1a1dcbaebc3ca07cf813ac1c5423ad0894a6ae9c9458",
+    "failedAttempts": 0,
+    "lockUntil": 0,
+    "createdAt": "2026-07-21T20:32:37.879Z",
+    "lastLoginAt": "2026-07-21T21:01:47.543Z",
+    "active": true
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mrv2dexb-t31rqc",
+    "username": "samuelito_bc",
+    "googleEmail": "samuel@gmail.com",
+    "role": "admin",
+    "passwordSalt": "80fb1b831fa7e25a3eb1d40ffa7bc01c",
+    "passwordHash": "9802d25ce73c7c2cc9a6b64c97dce471a4d60b68862bee38b44486e0fccb3e3c37beedaa5a76ffcc63dd3c5e7d52bbf3facf93d34814dae319b80d7f5f146aa3",
+    "failedAttempts": 0,
+    "lockUntil": 0,
+    "createdAt": "2026-07-21T19:46:09.795Z",
+    "lastLoginAt": "2026-07-21T19:51:45.067Z",
+    "active": true
+  },
+  {
+    "id": "mrv2evrp-uv3d01",
+    "username": "jack_tarazona",
+    "googleEmail": "jack@gmail.com",
+    "role": "user",
+    "passwordSalt": "6915b7457ef643283398a37d4d840d1c",
+    "passwordHash": "9315ef8ed7ca8b394cd588e8d968bbbb84b067c76661f8786efc43f807a527b0f2e628f2b42abf3c607c69a306b1e7dfdc78b8befaf094e24c82304647e43e90",
+    "failedAttempts": 0,
+    "lockUntil": 0,
+    "createdAt": "2026-07-21T19:47:18.278Z",
+    "lastLoginAt": "2026-07-21T19:47:30.653Z",
+    "active": true
+  },
+  {
+    "id": "mrv2j3va-gny21a",
+    "username": "yago_andy",
+    "googleEmail": "yago@gmail.com",
+    "role": "user",
+    "passwordSalt": "7427cc0990ec0a770d03657c6d452853",
+    "passwordHash": "6bf0d75819a2bf2988b7f6e5c7be4822b783bf553b21c6f625cb2333b9af0e8c347cc821e0616f5523d12d0cbcf50ad37fc7b99e5ad4e0e13a1708af7f74e147",
+    "failedAttempts": 0,
+    "lockUntil": 0,
+    "createdAt": "2026-07-21T19:50:35.400Z",
+    "lastLoginAt": "2026-07-21T19:52:51.977Z",
+    "active": true
+  }
+]
